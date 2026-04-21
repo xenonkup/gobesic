@@ -1,0 +1,2 @@
+Hello from note.txt
+Try editing this file and read it again.
